@@ -1,0 +1,1 @@
+export const MY_NEW_CONSTANT = 'This is a new constant value';
