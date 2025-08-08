@@ -1,3 +1,10 @@
+## [2.0.1](https://github.com/EliteSuperGames/auto-bump-poc/compare/v2.0.0...v2.0.1) (2025-08-08)
+
+
+### Bug Fixes
+
+* change dog logger ([d4b12c2](https://github.com/EliteSuperGames/auto-bump-poc/commit/d4b12c2e169bfac6e865605a254ee06554d3ddb0))
+
 # [2.0.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.3.0...v2.0.0) (2025-08-08)
 
 
