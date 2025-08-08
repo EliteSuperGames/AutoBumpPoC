@@ -1,3 +1,10 @@
+# [1.3.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.2.0...v1.3.0) (2025-08-08)
+
+
+### Features
+
+* added constants file ([a98f7da](https://github.com/EliteSuperGames/auto-bump-poc/commit/a98f7da156cf12adedd9fffdbb63a5c93e617db9))
+
 # [1.2.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.1.0...v1.2.0) (2025-08-08)
 
 
