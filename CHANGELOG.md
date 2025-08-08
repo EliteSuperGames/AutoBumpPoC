@@ -1,3 +1,13 @@
+# [2.0.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.3.0...v2.0.0) (2025-08-08)
+
+
+* Merge pull request [#11](https://github.com/EliteSuperGames/auto-bump-poc/issues/11) from EliteSuperGames/breaking/test-major-version ([b996a3b](https://github.com/EliteSuperGames/auto-bump-poc/commit/b996a3bc8b9b6f89e652afc25f4a93d488cb22d3))
+
+
+### BREAKING CHANGES
+
+* test if major version updates
+
 # [1.3.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.2.0...v1.3.0) (2025-08-08)
 
 
