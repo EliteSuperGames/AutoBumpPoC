@@ -1,3 +1,10 @@
+# [1.2.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.1.0...v1.2.0) (2025-08-08)
+
+
+### Features
+
+* add dog class ([6812d1d](https://github.com/EliteSuperGames/auto-bump-poc/commit/6812d1d2124984997f8e15b0c798f70cc2917ffd))
+
 # [1.1.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.0.0...v1.1.0) (2025-08-08)
 
 
