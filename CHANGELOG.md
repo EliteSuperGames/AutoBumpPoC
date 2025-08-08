@@ -1,3 +1,10 @@
+# [2.2.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v2.1.2...v2.2.0) (2025-08-08)
+
+
+### Features
+
+* one last try messing with changelog ([#15](https://github.com/EliteSuperGames/auto-bump-poc/issues/15)) ([1e9e436](https://github.com/EliteSuperGames/auto-bump-poc/commit/1e9e436f6ea726974f273b6b9ccb371df3cad8c4))
+
 ## [2.1.2](https://github.com/EliteSuperGames/auto-bump-poc/compare/v2.1.1...v2.1.2) (2025-08-08)
 
 
