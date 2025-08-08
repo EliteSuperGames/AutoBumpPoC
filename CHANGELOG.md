@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v1.0.0...v1.1.0) (2025-08-08)
+
+
+### Features
+
+* added third logger to trigger release ([925c464](https://github.com/EliteSuperGames/auto-bump-poc/commit/925c4645d71ba35f6683cd524520f384a108952e))
+
 # 1.0.0 (2025-08-08)
 
 
