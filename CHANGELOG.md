@@ -1,3 +1,10 @@
+# [2.1.0](https://github.com/EliteSuperGames/auto-bump-poc/compare/v2.0.1...v2.1.0) (2025-08-08)
+
+
+### Features
+
+* added enum file ([de472e4](https://github.com/EliteSuperGames/auto-bump-poc/commit/de472e49f28d27a2e62c05a483d5a165e4cb6bc2))
+
 ## [2.0.1](https://github.com/EliteSuperGames/auto-bump-poc/compare/v2.0.0...v2.0.1) (2025-08-08)
 
 
