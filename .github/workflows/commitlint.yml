@@ -1,0 +1,13 @@
+name: Commitlint
+on: 
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps: 
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: npm i -D @commitlint/{cli.config-conventional}
+      - run: npx commitlint --from=origin/master --to=HEAD
